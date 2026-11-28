@@ -20,16 +20,13 @@
       const card = el("section", "roadmap-stage " + status);
       const head = el("div", "roadmap-stage-head");
       head.append(el("h2", "", stage.name || "Untitled category"));
+      const goals = Array.isArray(stage.goals) ? stage.goals : [];
       const meter = el("span", "roadmap-stage-summary");
-      const progress = Math.max(0, Math.min(100, Number(stage.progress) || 0));
-      for (let i = 0; i < 10; i++) {
-        const bit = el("i", i < Math.round(progress / 10) ? "filled" : "");
-        meter.append(bit);
-      }
+      meter.setAttribute("aria-label", goals.length + (goals.length === 1 ? " goal" : " goals"));
+      for (let i = 0; i < goals.length; i++) meter.append(el("i"));
       head.append(meter, el("span", "roadmap-stage-status", stage.status || "Planned"));
       card.append(head);
       if (stage.description) card.append(el("p", "roadmap-stage-description", stage.description));
-      const goals = Array.isArray(stage.goals) ? stage.goals : [];
       if (goals.length) {
         const ul = el("ul", "roadmap-goal-list");
         goals.forEach((goal) => {
