@@ -555,3 +555,12 @@ footer strong { color: var(--text); letter-spacing: .1em; }
 .roadmap-stage-summary i { background: var(--accent); }
 .roadmap-stage.done .roadmap-stage-summary i,
 .roadmap-stage.in-progress .roadmap-stage-summary i { background: var(--accent); }
+
+/* Nested roadmap sub-goals */
+.roadmap-subgoal-list { list-style:none; margin:9px 0 3px 19px; padding:0 0 0 14px; border-left:1px solid var(--line); }
+.roadmap-subgoal { position:relative; padding:7px 0 7px 12px; color:var(--muted); font-size:.82rem; }
+.roadmap-subgoal:before { content:"";position:absolute;left:-18px;top:13px;width:7px;height:7px;background:#333;border:1px solid var(--bg); }
+.roadmap-subgoal.done:before { background:#efede7; }
+.roadmap-subgoal.in-progress:before { background:#ff9850; }
+.roadmap-subgoal-title { display:block; color:var(--text); }
+.roadmap-subgoal-description { display:block; color:var(--muted); font-size:.76rem; margin-top:2px; }
