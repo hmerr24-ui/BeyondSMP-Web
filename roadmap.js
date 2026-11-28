@@ -41,6 +41,26 @@
             track.append(fill);
             li.append(track);
           }
+          const subgoals = Array.isArray(goal.subgoals) ? goal.subgoals : [];
+          if (subgoals.length) {
+            const subList = el("ul", "roadmap-subgoal-list");
+            subgoals.forEach((subgoal) => {
+              const subState = subgoal.status === "Done" ? "done" : subgoal.status === "In progress" ? "in-progress" : "planned";
+              const subItem = el("li", "roadmap-subgoal " + subState);
+              subItem.append(el("span", "roadmap-subgoal-title", subgoal.title || "Untitled sub-goal"));
+              if (subgoal.description) subItem.append(el("span", "roadmap-subgoal-description", subgoal.description));
+              const subProgress = Math.max(0, Math.min(100, Number(subgoal.progress) || 0));
+              if (subProgress > 0) {
+                const subTrack = el("div", "roadmap-goal-track");
+                const subFill = el("i");
+                subFill.style.width = subProgress + "%";
+                subTrack.append(subFill);
+                subItem.append(subTrack);
+              }
+              subList.append(subItem);
+            });
+            li.append(subList);
+          }
           ul.append(li);
         });
         card.append(ul);
