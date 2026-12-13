@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "updated_at": "managed-in-Git",
+  "services": [
+    {
+      "id": "minecraft",
+      "name": "Minecraft Server",
+      "description": "Beyond SMP Minecraft server availability.",
+      "category": "Game server",
+      "monitor_id": "",
+      "enabled": true,
+      "notify": true,
+      "url": "https://status.beyond-smp.com"
+    },
+    {
+      "id": "main-website",
+      "name": "Main Website",
+      "description": "The public Beyond SMP website.",
+      "category": "Website",
+      "monitor_id": "",
+      "enabled": true,
+      "notify": true,
+      "url": "https://beyond-smp.com"
+    },
+    {
+      "id": "events-website",
+      "name": "Events Website",
+      "description": "Beyond SMP events and announcements.",
+      "category": "Website",
+      "monitor_id": "",
+      "enabled": true,
+      "notify": true,
+      "url": "https://events.beyond-smp.com"
+    },
+    {
+      "id": "discord-bot",
+      "name": "Beyond Discord Bot",
+      "description": "Discord bot commands and community services.",
+      "category": "Discord",
+      "monitor_id": "",
+      "enabled": true,
+      "notify": true,
+      "url": "https://discord.com"
+    },
+    {
+      "id": "store",
+      "name": "Beyond Store",
+      "description": "Beyond SMP Tebex storefront.",
+      "category": "Store",
+      "monitor_id": "",
+      "enabled": true,
+      "notify": true,
+      "url": ""
+    },
+    {
+      "id": "staff-portal",
+      "name": "Staff Portal",
+      "description": "Private staff tools and administration portal.",
+      "category": "Staff",
+      "monitor_id": "",
+      "enabled": true,
+      "notify": true,
+      "url": "https://staff.beyond-smp.com"
+    },
+    {
+      "id": "help-centre",
+      "name": "Help Centre",
+      "description": "Beyond SMP player help and support.",
+      "category": "Website",
+      "monitor_id": "",
+      "enabled": true,
+      "notify": true,
+      "url": "https://help.beyond-smp.com"
+    },
+    {
+      "id": "applications",
+      "name": "Applications",
+      "description": "Beyond SMP applications portal.",
+      "category": "Website",
+      "monitor_id": "",
+      "enabled": true,
+      "notify": true,
+      "url": "https://apply.beyond-smp.com"
+    }
+  ]
+}
