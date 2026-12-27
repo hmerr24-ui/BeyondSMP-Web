@@ -568,3 +568,14 @@ footer strong { color: var(--text); letter-spacing: .1em; }
 /* Phase 1 redesign: element accents (ATLA) */
 :root{--air:#BFE3F0;--fire:#E23B2E;--earth:#57A639;--water:#2E7FC2;--sunrise:#FF7A1A}
 .hero-mark{color:rgba(244,197,27,.14)}
+
+/* Phase 1 mobile header fix: bigger crest, nav on one row */
+.site-logo{width:46px;height:46px}
+@media (max-width:800px){
+  .navbar{flex-wrap:wrap;height:auto;padding:12px 5vw 10px;row-gap:10px}
+  .brand{gap:10px}
+  .site-logo{width:52px;height:52px}
+  .brand-text{display:block;font-size:1.15rem}
+  .navbar nav{order:3;width:100%;flex-wrap:nowrap;justify-content:space-between;gap:8px}
+  .navbar nav a{font-size:.7rem;letter-spacing:.06em;white-space:nowrap}
+}

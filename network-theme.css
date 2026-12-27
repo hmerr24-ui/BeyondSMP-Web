@@ -102,5 +102,5 @@ footer {
 }
 @media (max-width: 700px) {
   header, .navbar, .site-header { gap: 14px; }
-  nav { flex-wrap: wrap; }
+  nav { flex-wrap: nowrap; }
 }
