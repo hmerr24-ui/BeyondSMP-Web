@@ -2,98 +2,103 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&display=swap');
 
 :root {
-  --bg: #080909 !important;
-  --panel: #111313 !important;
-  --panel-hover: #171a18 !important;
-  --text: #f1f1ed !important;
-  --muted: #9b9e99 !important;
-  --accent: #c9a84c !important;
-  --gold: #c9a84c !important;
-  --gold2: #dfbf5d !important;
-  --line: #292c2a !important;
-  --border: #292c2a !important;
-  --card: #111313 !important;
-  --card2: #101211 !important;
+  --bg: #0D1043 !important;
+  --panel: #161A45 !important;
+  --panel-hover: #1D2160 !important;
+  --text: #F5F2DF !important;
+  --muted: #A8ABD0 !important;
+  --accent: #F4C51B !important;
+  --gold: #F4C51B !important;
+  --gold2: #FFD45B !important;
+  --line: #2A2F6B !important;
+  --border: #2A2F6B !important;
+  --card: #161A45 !important;
+  --card2: #12153D !important;
+  --sunrise: #FF7A1A !important;
+  --air: #BFE3F0 !important;
+  --fire: #E23B2E !important;
+  --earth: #57A639 !important;
+  --water: #2E7FC2 !important;
 }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
   background:
-    radial-gradient(circle at 80% 10%, rgba(126,37,37,.14), transparent 32rem),
-    #080909 !important;
-  color: #f1f1ed !important;
+    radial-gradient(circle at 80% 10%, rgba(255,122,26,.14), transparent 32rem),
+    #0D1043 !important;
+  color: #F5F2DF !important;
   font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
   line-height: 1.6;
 }
 h1, h2, h3, h4, .brand, .eyebrow, .kicker, .num, .tag, .card-number {
   font-family: Oswald, Inter, sans-serif !important;
 }
-h1, h2, h3, h4 { color: #f1f1ed; }
+h1, h2, h3, h4 { color: #F5F2DF; }
 a { transition: color .18s ease, border-color .18s ease, background .18s ease, transform .18s ease; }
 header, .navbar, .site-header {
-  background: rgba(8,9,9,.94) !important;
-  border-bottom: 1px solid #292c2a !important;
+  background: rgba(13,16,67,.94) !important;
+  border-bottom: 1px solid #2A2F6B !important;
   backdrop-filter: blur(14px);
 }
 .brand b, .eyebrow, .kicker, .tag, .card-number, .num,
 .card-link, .cardlink, .quick strong, .network-list-number,
 .network-list-card b, .notice b, .feature span, .meta span {
-  color: #c9a84c !important;
+  color: #F4C51B !important;
 }
-nav a, .toplink, .staff { color: #c5c7c2; }
-nav a:hover, .toplink:hover, .staff:hover { color: #dfbf5d !important; }
+nav a, .toplink, .staff { color: #C9CBE8; }
+nav a:hover, .toplink:hover, .staff:hover { color: #FFD45B !important; }
 button, .button, .btn, .staff {
   border-radius: 8px !important;
 }
 .button.primary, .btn:not(.dark), button.primary {
-  background: #c9a84c !important;
-  border-color: #c9a84c !important;
-  color: #101110 !important;
+  background: #FF7A1A !important;
+  border-color: #FF7A1A !important;
+  color: #1A0E02 !important;
 }
 .button.primary:hover, .btn:not(.dark):hover, button.primary:hover {
-  background: #dfbf5d !important;
-  border-color: #dfbf5d !important;
+  background: #FFD45B !important;
+  border-color: #FFD45B !important;
 }
 .button.secondary, .btn.dark, .staff {
   background: transparent !important;
-  color: #f1f1ed !important;
-  border: 1px solid #494334 !important;
+  color: #F5F2DF !important;
+  border: 1px solid #3A3F7A !important;
 }
 .card, .feature, .next, .empty, .panel, .status-card, .quick a,
 .network-card, .network-list-card, .choice-card, .info-card,
 .faction-card, .hero-card, .notice, .minecraft-panel, .history-card,
 .grid a, .service-placeholder, .meta {
-  background-color: #111313 !important;
-  border-color: #292c2a !important;
+  background-color: #161A45 !important;
+  border-color: #2A2F6B !important;
   border-radius: 10px !important;
-  color: #f1f1ed;
+  color: #F5F2DF;
 }
 .card:hover, .quick a:hover, .network-card:hover, .network-list-card:hover,
 .choice-card:hover, .grid a:hover {
-  border-color: #c9a84c !important;
-  background-color: #171a18 !important;
+  border-color: #F4C51B !important;
+  background-color: #1D2160 !important;
 }
 p, li, small, .muted, .lead, .intro, .section-text, .hero-text,
 .card p, .feature p, footer, .tagline {
-  color: #b0b2ac;
+  color: #B9BCD9;
 }
 input, select, textarea {
-  background: #0d0f0e !important;
-  color: #f1f1ed !important;
-  border: 1px solid #383b36 !important;
+  background: #080A2E !important;
+  color: #F5F2DF !important;
+  border: 1px solid #2A2F6B !important;
   border-radius: 8px !important;
 }
 input:focus, select:focus, textarea:focus {
   outline: none;
-  border-color: #c9a84c !important;
-  box-shadow: 0 0 0 3px rgba(201,168,76,.12);
+  border-color: #F4C51B !important;
+  box-shadow: 0 0 0 3px rgba(244,197,27,.12);
 }
-.notice { border-left: 3px solid #c9a84c !important; }
-code { background: #080909 !important; border-color: #292c2a !important; color: #dfbf5d; }
+.notice { border-left: 3px solid #F4C51B !important; }
+code { background: #0D1043 !important; border-color: #2A2F6B !important; color: #FFD45B; }
 footer {
   background: transparent !important;
-  border-top: 1px solid #292c2a !important;
+  border-top: 1px solid #2A2F6B !important;
 }
 @media (max-width: 700px) {
   header, .navbar, .site-header { gap: 14px; }
